@@ -4,18 +4,19 @@ export default defineConfig({
   title: 'Anchored Trading API',
   description: 'Trading API Developer Guide for Anchored Finance',
 
+  base: '/trading-api-docs/',
   lastUpdated: true,
   cleanUrls: true,
 
   head: [
-    ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
+    ['link', { rel: 'icon', type: 'image/svg+xml', href: '/trading-api-docs/favicon.svg' }],
     ['meta', { name: 'theme-color', content: '#0f172a' }],
     ['meta', { name: 'og:type', content: 'website' }],
     ['meta', { name: 'og:site_name', content: 'Anchored Trading API Docs' }],
   ],
 
   themeConfig: {
-    logo: '/logo.svg',
+    logo: '/trading-api-docs/logo.svg',
     socialLinks: [
       { icon: 'github', link: 'https://github.com/MondayTrade/trading-api-docs' },
     ],
