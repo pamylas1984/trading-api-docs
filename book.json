@@ -1,0 +1,23 @@
+{
+  "title": "Anchored Trading API",
+  "description": "Trading API Developer Guide for Anchored Finance — 代币化股票交易平台 RESTful API 文档",
+  "author": "Anchored Finance",
+  "language": "zh",
+  "root": ".",
+  "structure": {
+    "readme": "LANGS.md"
+  },
+  "plugins": [
+    "theme-comscore",
+    "expandable-chapters",
+    "copy-code-button",
+    "back-to-top-button",
+    "tabs",
+    "hints"
+  ],
+  "pluginsConfig": {
+    "theme-default": {
+      "showLevel": true
+    }
+  }
+}

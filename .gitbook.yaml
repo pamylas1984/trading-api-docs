@@ -1,0 +1,8 @@
+# GitBook.com platform configuration
+root: ./
+
+structure:
+  readme: LANGS.md
+  summary: SUMMARY.md
+
+redirects: {}
